@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid invoice records processed,Output contains 160 records,PASS,normal_test.png
+T02,Empty input file,Error raised for empty input,ValueError raised and test passed,PASS,empty_test.png
+T03,Duplicate records,Duplicate invoice IDs rejected,1 accepted and 1 rejected,PASS,duplicate_test.png
